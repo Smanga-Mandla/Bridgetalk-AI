@@ -1,0 +1,24 @@
+# Java and Maven
+**/target/
+**/build/
+*.class
+*.log
+
+# JavaScript tooling
+**/node_modules/
+**/dist/
+**/.next/
+**/.vite/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
